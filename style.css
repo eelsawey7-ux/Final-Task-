@@ -1,0 +1,195 @@
+/* تنسيق عام للصفحة */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #f2f6fa;
+    color: #263746;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.page-header {
+    background-color: #123b5d;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.page-header h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+}
+
+.page-header > p {
+    margin: 0 0 20px;
+    color: #dcecf7;
+}
+
+.student-info {
+    margin: 20px auto 0;
+    padding: 12px;
+    max-width: 650px;
+    background-color: #1d5279;
+    border-radius: 10px;
+}
+
+.student-info p {
+    margin: 4px 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 22px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(18, 59, 93, 0.08);
+}
+
+h2 {
+    color: #14547d;
+    font-size: 24px;
+    margin-top: 0;
+    border-right: 4px solid #20a6a6;
+    padding-right: 12px;
+}
+
+h3 {
+    color: #247b91;
+    font-size: 20px;
+}
+
+p {
+    margin: 10px 0;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+strong {
+    color: #123b5d;
+}
+
+.welcome-section {
+    text-align: center;
+    background-color: #e7f4f8;
+}
+
+button {
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-size: 17px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #065f69;
+}
+
+.welcome-message {
+    color: #14547d;
+    font-weight: bold;
+    min-height: 30px;
+}
+
+.image-section {
+    text-align: center;
+}
+
+.image-section img {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    margin: 15px auto;
+    border-radius: 10px;
+}
+
+.image-caption {
+    color: #637789;
+    font-size: 14px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+th, td {
+    border: 1px solid #cbd8e2;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background-color: #dcecf5;
+    color: #123b5d;
+}
+
+tr:nth-child(even) {
+    background-color: #f6f9fb;
+}
+
+a {
+    color: #087e8b;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #123b5d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* تحسين العرض على الشاشات الصغيرة */
+@media (max-width: 600px) {
+    body {
+        font-size: 15px;
+    }
+
+    .page-header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    section {
+        padding: 17px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+}

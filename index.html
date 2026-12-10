@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أساسيات استضافة الويب وأسماء النطاقات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <h1>أساسيات استضافة الويب وأسماء النطاقات</h1>
+        <p>دورهما في إتاحة المواقع الإلكترونية عبر الإنترنت</p>
+        <div class="student-info">
+            <p>إعداد الطالبة: إيمان محمود الصاوي طلبه</p>
+            <p>الرقم الجامعي: 2502425</p>
+            <p>إشراف: دكتورة مها زغلول</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="welcome-section">
+            <h2>مرحبًا بك في صفحة البحث</h2>
+            <p>اضغط على الزر للتعرف على رسالة الترحيب التفاعلية.</p>
+            <button id="welcomeButton" type="button">اضغط هنا للترحيب</button>
+            <p id="welcomeMessage" class="welcome-message" aria-live="polite"></p>
+        </section>
+
+        <section>
+            <h2>المقدمة</h2>
+            <p>
+                أصبحت المواقع الإلكترونية من أهم وسائل التواصل وتبادل المعلومات
+                وتقديم الخدمات عبر الإنترنت. ولكي يستطيع المستخدم الوصول إلى أي
+                موقع إلكتروني، توجد مجموعة من العناصر التقنية التي تعمل معًا،
+                ومن أهمها استضافة الويب وأسماء النطاقات ونظام DNS.
+            </p>
+        </section>
+
+        <section>
+            <h2>أولًا: استضافة الويب</h2>
+            <p>
+                <strong>استضافة الويب (Web Hosting)</strong> هي خدمة تسمح بتخزين
+                ملفات الموقع الإلكتروني على جهاز يُسمى الخادم (Server)، ويكون
+                متصلًا بالإنترنت حتى يستطيع الزوار الوصول إلى الموقع وعرض محتواه.
+            </p>
+
+            <h3>أنواع استضافة الويب</h3>
+            <ul>
+                <li><strong>الاستضافة المشتركة:</strong> يشترك أكثر من موقع في موارد خادم واحد، وتناسب المواقع الصغيرة.</li>
+                <li><strong>استضافة VPS:</strong> توفر موارد وبيئة افتراضية أكثر استقلالًا وتحكمًا.</li>
+                <li><strong>استضافة الخادم المخصص:</strong> تمنح موقعًا واحدًا خادمًا مخصصًا وموارد أكبر.</li>
+                <li><strong>الاستضافة السحابية:</strong> تعتمد على مجموعة من الخوادم وتتميز بالمرونة وقابلية التوسع.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>ثانيًا: أسماء النطاقات</h2>
+            <p>
+                <strong>اسم النطاق (Domain Name)</strong> هو العنوان الذي يكتبه
+                المستخدم في متصفح الإنترنت للوصول إلى موقع معين، مثل
+                <strong>example.com</strong>. ويساعد اسم النطاق على تذكر عنوان
+                الموقع بسهولة بدلًا من كتابة عنوان IP الرقمي.
+            </p>
+        </section>
+
+        <section>
+            <h2>ثالثًا: نظام أسماء النطاقات DNS</h2>
+            <p>
+                <strong>نظام DNS (Domain Name System)</strong> هو النظام الذي
+                يترجم أسماء النطاقات إلى عناوين IP، ليساعد المتصفح على تحديد
+                الخادم الذي يحتوي على ملفات الموقع المطلوب.
+            </p>
+        </section>
+
+        <section class="image-section">
+            <h2>صورة توضيحية لاستضافة المواقع</h2>
+            <img src="images/hosting.png" alt="رسم توضيحي لخوادم استضافة المواقع والإنترنت">
+            <p class="image-caption">توضح الصورة الخوادم التي تستضيف المواقع واتصالها بالإنترنت.</p>
+        </section>
+
+        <section>
+            <h2>رابعًا: مقارنة بين أنواع الاستضافة</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>نوع الاستضافة</th>
+                            <th>أهم المميزات</th>
+                            <th>الاستخدام المناسب</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>المشتركة</td>
+                            <td>تكلفة منخفضة وسهولة الاستخدام</td>
+                            <td>المواقع الصغيرة والشخصية</td>
+                        </tr>
+                        <tr>
+                            <td>VPS</td>
+                            <td>موارد وتحكم أكبر من الاستضافة المشتركة</td>
+                            <td>المواقع المتوسطة</td>
+                        </tr>
+                        <tr>
+                            <td>الخادم المخصص</td>
+                            <td>موارد كاملة وتحكم مرتفع</td>
+                            <td>المواقع الكبيرة</td>
+                        </tr>
+                        <tr>
+                            <td>السحابية</td>
+                            <td>المرونة وإمكانية زيادة الموارد</td>
+                            <td>المواقع ذات الزيارات المتغيرة</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2>خامسًا: مثال تطبيقي</h2>
+            <p>
+                عند إنشاء موقع إلكتروني لمتجر افتراضي باسم «رونق»، نحتاج إلى
+                إعداد صفحات الموقع، واختيار اسم نطاق مناسب، ثم توفير استضافة
+                لحفظ ملفات الموقع وإتاحتها للزوار. ويمكن نشر الصفحات الثابتة
+                التي تعتمد على HTML وCSS باستخدام GitHub Pages، بينما يحتاج
+                المتجر الكامل الذي يتضمن قواعد بيانات ومعالجة للطلبات إلى
+                خدمات خلفية مناسبة.
+            </p>
+        </section>
+
+        <section>
+            <h2>الخاتمة</h2>
+            <p>
+                تعد استضافة الويب وأسماء النطاقات من العناصر الأساسية لعمل
+                المواقع الإلكترونية؛ فالاستضافة توفر المكان الذي تُحفظ فيه
+                ملفات الموقع، واسم النطاق يسهل على المستخدم الوصول إليه،
+                بينما يقوم نظام DNS بربط اسم النطاق بعنوان الخادم. ويؤدي
+                تكامل هذه العناصر إلى إتاحة المواقع عبر الإنترنت.
+            </p>
+        </section>
+
+        <section>
+            <h2>المراجع</h2>
+            <ul class="references">
+                <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works" target="_blank" rel="noopener">MDN - How the Web Works</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name" target="_blank" rel="noopener">MDN - What is a Domain Name?</a></li>
+                <li><a href="https://www.cloudflare.com/learning/dns/what-is-dns/" target="_blank" rel="noopener">Cloudflare - What is DNS?</a></li>
+                <li><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" target="_blank" rel="noopener">GitHub Docs - What is GitHub Pages?</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>تم إعداد هذا البحث لأغراض تعليمية</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
